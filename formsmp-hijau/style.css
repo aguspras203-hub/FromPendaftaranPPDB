@@ -1,0 +1,336 @@
+:root {
+  --hijau-utama:   #341a7a;
+  --hijau-gelap:   #145c38;
+  --hijau-muda:    #e8f5ee;
+  --hijau-border:  #a8d5b8;
+  --teks-utama:    #1e2d23;
+  --teks-abu:      #6b7f72;
+  --putih:         #ffffff;
+  --bg-halaman:    #f2f7f4;
+}
+
+/* ===== FONT ===== */
+* {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ===== BODY & LAYOUT ===== */
+body {
+  background-color: var(--bg-halaman);
+  min-height: 100vh;
+}
+
+.wrapper {
+  display: flex;
+  max-width: 860px;
+  margin: 36px auto;
+  background: var(--putih);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(26, 122, 74, 0.13);
+  overflow: hidden;
+}
+
+/* Strip hijau kiri */
+.sidebar-strip {
+  width: 10px;
+  background: linear-gradient(180deg, var(--hijau-utama), var(--hijau-gelap));
+  flex-shrink: 0;
+}
+
+.form-wrapper {
+  flex: 1;
+  padding: 32px 36px;
+}
+
+/* ===== HEADER ===== */
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 2px solid var(--hijau-utama);
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+
+.header-badge {
+  background: var(--hijau-utama);
+  color: var(--putih);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.header-text h4 {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--hijau-utama);
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.header-text h5 {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--teks-utama);
+  margin: 2px 0 0;
+}
+
+.header-sub {
+  font-size: 12px;
+  color: var(--teks-abu);
+  margin: 4px 0 0;
+}
+
+.header-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* ===== SECTION BLOCK ===== */
+.section-block {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px dashed var(--hijau-border);
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--hijau-utama);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.section-num {
+  background: var(--hijau-utama);
+  color: var(--putih);
+  font-size: 11px;
+  font-weight: 700;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ===== FIELD INPUTS ===== */
+.field-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--teks-utama);
+  margin-bottom: 5px;
+  display: block;
+}
+
+.field-input {
+  font-size: 13px;
+  border: 1.5px solid #d0e4d8;
+  border-radius: 8px;
+  padding: 7px 11px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field-input:focus {
+  border-color: var(--hijau-utama);
+  box-shadow: 0 0 0 3px rgba(26, 122, 74, 0.12);
+  outline: none;
+}
+
+/* ===== RADIO JENIS KELAMIN ===== */
+.gender-group {
+  display: flex;
+  gap: 12px;
+}
+
+.gender-opt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--teks-utama);
+  cursor: pointer;
+  border: 1.5px solid #d0e4d8;
+  border-radius: 8px;
+  padding: 6px 14px;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.gender-opt:has(input:checked) {
+  background: var(--hijau-muda);
+  border-color: var(--hijau-utama);
+  color: var(--hijau-gelap);
+}
+
+.gender-opt input[type="radio"] {
+  accent-color: var(--hijau-utama);
+}
+
+/* ===== PREFIX TAG INPUT GROUP ===== */
+.prefix-tag {
+  background: var(--hijau-utama);
+  color: var(--putih);
+  font-weight: 700;
+  font-size: 12px;
+  border: none;
+  border-radius: 8px 0 0 8px !important;
+  padding: 0 14px;
+}
+
+/* ===== NILAI CARD ===== */
+.nilai-card {
+  background: var(--hijau-muda);
+  border: 1px solid var(--hijau-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  height: 100%;
+}
+
+.nilai-card-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--hijau-gelap);
+  margin-bottom: 12px;
+}
+
+.nilai-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.nilai-row span {
+  flex: 1;
+  color: var(--teks-utama);
+}
+
+.nilai-input {
+  max-width: 100px;
+  text-align: center;
+  font-size: 13px;
+  border: 1.5px solid #b8d9c4;
+  border-radius: 7px;
+  padding: 5px 8px;
+}
+
+.nilai-input:focus {
+  border-color: var(--hijau-utama);
+  box-shadow: 0 0 0 2px rgba(26,122,74,0.1);
+  outline: none;
+}
+
+.total-row input {
+  background: var(--putih) !important;
+  border-color: var(--hijau-utama) !important;
+  color: var(--hijau-gelap);
+  font-weight: 700;
+}
+
+/* ===== TOTAL AKHIR ===== */
+.total-card {
+  background: var(--hijau-gelap);
+  border-radius: 12px;
+  padding: 20px 24px;
+  color: var(--putih);
+}
+
+.total-card .nilai-card-title {
+  color: #a8f0c4;
+}
+
+.total-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.total-label {
+  font-size: 13px;
+  color: #cceedd;
+}
+
+.total-label small {
+  color: #88ccaa;
+}
+
+.total-value {
+  background: var(--putih);
+  color: var(--hijau-gelap);
+  font-weight: 800;
+  font-size: 18px;
+  border-radius: 8px;
+  padding: 6px 18px;
+  min-width: 70px;
+  text-align: center;
+  display: inline-block;
+  letter-spacing: 0.5px;
+}
+
+/* ===== TOMBOL AKSI ===== */
+.aksi-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--hijau-border);
+}
+
+.btn-aksi {
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 22px;
+}
+
+.btn-success {
+  background-color: var(--hijau-utama);
+  border-color: var(--hijau-utama);
+}
+
+.btn-success:hover {
+  background-color: var(--hijau-gelap);
+  border-color: var(--hijau-gelap);
+}
+
+/* ===== KETERANGAN ===== */
+.keterangan-box {
+  background: #fff8e6;
+  border: 1px solid #f0d080;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 12px;
+  color: #6b5a20;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+/* ===== NOTIFIKASI ===== */
+#notifArea .alert {
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

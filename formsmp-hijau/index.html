@@ -1,0 +1,362 @@
+<!-- Agus Prasetyo_2411500636 -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulir Pendaftaran Siswa Baru SMP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <div class="sidebar-strip"></div>
+
+  <div class="form-wrapper">
+
+    <div class="form-header">
+      <div class="header-badge">PPDB</div>
+      <div class="header-text">
+        <h4>FORMULIR PENDAFTARAN</h4>
+        <h5>CALON SISWA BARU SMP</h5>
+        <p class="header-sub">Tahun Pelajaran 2024 / 2025</p>
+      </div>
+      <img src="img/logo-smp.png" alt="Logo SMP" class="header-logo">
+    </div>
+
+    <div id="notifArea"></div>
+
+    <div class="section-block">
+      <div class="section-label">
+        <span class="section-num">I</span>
+        <span>Data Pribadi Siswa</span>
+      </div>
+
+      <div class="row g-3"> 
+
+        <div class="col-md-5">
+          <label class="field-label">No. UN / US SD / MI / Sederajat</label>
+          <input type="text" class="form-control field-input" id="nomorUN" placeholder="Nomor UN / US">
+        </div>
+
+        <div class="col-md-7">
+          <label class="field-label">Nama Lengkap Siswa</label>
+          <input type="text" class="form-control field-input" id="namaSiswa" placeholder="Nama lengkap sesuai akta">
+        </div>
+
+        <div class="col-md-4">
+          <label class="field-label">Jenis Kelamin</label>
+          <div class="gender-group mt-1">
+            <label class="gender-opt" id="lblLaki">
+              <input type="radio" name="jenisKelamin" value="L" id="rdLaki"> Laki-laki
+            </label>
+            <label class="gender-opt" id="lblPerempuan">
+              <input type="radio" name="jenisKelamin" value="P" id="rdPerempuan"> Perempuan
+            </label>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <label class="field-label">Tempat Lahir</label>
+          <input type="text" class="form-control field-input" id="tmptLahir" placeholder="Kota / Kabupaten">
+        </div>
+
+        <div class="col-md-4">
+          <label class="field-label">Tanggal Lahir</label>
+          <input type="date" class="form-control field-input" id="tglLahir">
+        </div>
+
+        <div class="col-md-6">
+          <label class="field-label">Nama Orang Tua / Wali</label>
+          <input type="text" class="form-control field-input" id="namaWali" placeholder="Nama lengkap orang tua / wali">
+        </div>
+
+        <div class="col-md-6">
+          <label class="field-label">Agama</label>
+          <select class="form-select field-input" id="pilihAgama">
+            <option value="">— Pilih Agama —</option>
+            <option value="Islam">Islam</option>
+            <option value="Kristen">Kristen</option>
+            <option value="Katolik">Katolik</option>
+            <option value="Hindu">Hindu</option>
+            <option value="Buddha">Buddha</option>
+            <option value="Konghucu">Konghucu</option>
+          </select>
+        </div>
+
+        <div class="col-12">
+          <label class="field-label">Alamat Lengkap <small class="text-muted">(sesuai KK / KTP Orang Tua)</small></label>
+          <input type="text" class="form-control field-input" id="alamatLengkap" placeholder="Jalan, RT/RW, Kelurahan, Kecamatan">
+        </div>
+
+        <div class="col-md-5">
+          <label class="field-label">Kota / Kabupaten</label>
+          <input type="text" class="form-control field-input" id="kotaAsal" placeholder="Contoh: Banyumas">
+          <div class="form-text fst-italic">Tulis Banyumas jika dari Kab. Banyumas</div>
+        </div>
+
+        <div class="col-md-4">
+          <label class="field-label">No. HP / Telepon</label>
+          <input type="tel" class="form-control field-input" id="noHP" placeholder="08xx-xxxx-xxxx">
+        </div>
+
+        <div class="col-md-3">
+          <label class="field-label">Asal Sekolah</label>
+          <input type="text" class="form-control field-input" id="sekolahAsal" placeholder="Nama SD / MI">
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">
+        <span class="section-num">II</span>
+        <span>Pilihan Sekolah Tujuan</span>
+      </div>
+
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <label class="field-label">Pilihan Pertama</label>
+          <div class="input-group">
+            <span class="input-group-text prefix-tag">SMP</span>
+            <input type="text" class="form-control field-input" id="tujuan1" placeholder="Nama SMP pilihan ke-1">
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="field-label">Pilihan Kedua</label>
+          <div class="input-group">
+            <span class="input-group-text prefix-tag">SMP</span>
+            <input type="text" class="form-control field-input" id="tujuan2" placeholder="Nama SMP pilihan ke-2">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section-block">
+      <div class="section-label">
+        <span class="section-num">III</span>
+        <span>Data Penilaian PPDB</span>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="nilai-card">
+            <div class="nilai-card-title">A. Nilai Ujian Sekolah / Madrasah (NUS/M)</div>
+
+            <div class="nilai-row">
+              <span>1. Bahasa Indonesia</span>
+              <input type="number" class="form-control nilai-input" id="nilaiIndonesia" min="0" max="100" placeholder="0–100">
+            </div>
+            <div class="nilai-row">
+              <span>2. Matematika</span>
+              <input type="number" class="form-control nilai-input" id="nilaiMatematika" min="0" max="100" placeholder="0–100">
+            </div>
+            <div class="nilai-row">
+              <span>3. Ilmu Pengetahuan Alam</span>
+              <input type="number" class="form-control nilai-input" id="nilaiIPA" min="0" max="100" placeholder="0–100">
+            </div>
+
+            <div class="nilai-row total-row mt-2">
+              <span class="fw-bold">Jumlah NUS/M (A)</span>
+              <input type="text" class="form-control nilai-input fw-bold" id="totalNUSM" readonly value="0">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="nilai-card">
+            <div class="nilai-card-title">B. Nilai Bonus Prestasi (NBP)</div>
+            <div class="d-flex align-items-center gap-2 mb-4">
+              <input type="number" class="form-control nilai-input" id="nilaiBonus" min="0" placeholder="Isi jika ada" style="max-width:120px;">
+              <small class="text-muted fst-italic">kosongkan jika tidak ada</small>
+            </div>
+
+            <div class="nilai-card-title">C. Nilai Potensi Lokal (NPL)</div>
+
+            <div class="nilai-row">
+              <span>NPL Pilihan 1 (*)</span>
+              <select class="form-select nilai-input" id="npl1">
+                <option value="0">— pilih —</option>
+                <option value="15">15</option>
+                <option value="10">10</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <div class="nilai-row">
+              <span>NPL Pilihan 2 (**)</span>
+              <select class="form-select nilai-input" id="npl2">
+                <option value="0">— pilih —</option>
+                <option value="15">15</option>
+                <option value="10">10</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <small class="text-muted fst-italic d-block mt-2">Desa/Kel.(15) · Kecamatan(10) · Kab.Banyumas(5)</small>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="total-card">
+            <div class="nilai-card-title mb-3">D. Total Nilai Akhir PPDB SMP</div>
+            <div class="d-flex flex-wrap gap-4">
+              <div class="total-item">
+                <span class="total-label">Pilihan 1 &nbsp;<small>(A + B + C*)</small></span>
+                <span class="total-value" id="totalAkhir1">0</span>
+              </div>
+              <div class="total-item">
+                <span class="total-label">Pilihan 2 &nbsp;<small>(A + B + C**)</small></span>
+                <span class="total-value" id="totalAkhir2">0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="aksi-row">
+      <button type="button" class="btn btn-success btn-aksi" id="btnSimpan">
+        ✔ Hitung &amp; Simpan
+      </button>
+      <button type="button" class="btn btn-outline-secondary btn-aksi" id="btnReset">
+        ↺ Reset Form
+      </button>
+    </div>
+
+    <div class="keterangan-box">
+      <strong>Keterangan Penting:</strong>
+      <ol class="mb-0 mt-2 ps-3">
+        <li>Periksa seluruh data sebelum menandatangani formulir. Hubungi petugas jika ada kekeliruan.</li>
+        <li>Setelah ditandatangani, pilihan sekolah tidak dapat diubah.</li>
+        <li>Selama nama tercantum dalam jurnal, pendaftar tidak dapat mengubah pilihan maupun urutannya.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+  $(document).ready(function () {
+
+  $('#nilaiIndonesia, #nilaiMatematika, #nilaiIPA, #nilaiBonus')
+    .on('input', kalkulasiNilai);
+
+  $('#npl1, #npl2')
+    .on('change', kalkulasiNilai);
+
+  function kalkulasiNilai() {
+    var indonesia  = parseFloat($('#nilaiIndonesia').val())  || 0;
+    var matematika = parseFloat($('#nilaiMatematika').val()) || 0;
+    var ipa        = parseFloat($('#nilaiIPA').val())        || 0;
+    var bonus      = parseFloat($('#nilaiBonus').val())      || 0;
+    var lokal1     = parseFloat($('#npl1').val())            || 0;
+    var lokal2     = parseFloat($('#npl2').val())            || 0;
+
+    var jumlahNUSM = indonesia + matematika + ipa;
+    var akhir1     = jumlahNUSM + bonus + lokal1;
+    var akhir2     = jumlahNUSM + bonus + lokal2;
+
+    $('#totalNUSM').val(jumlahNUSM);
+    $('#totalAkhir1').text(akhir1);
+    $('#totalAkhir2').text(akhir2);
+  }
+
+  function tampilkanNotif(pesan, jenis) {
+    var html = '<div class="alert alert-' + jenis + ' alert-dismissible fade show" role="alert">'
+             + pesan
+             + '<button type="button" class="btn-close" data-bs-dismiss="alert"></button>'
+             + '</div>';
+    $('#notifArea').html(html);
+    $('html, body').animate({ scrollTop: 0 }, 300);
+  }
+
+  $('#btnSimpan').on('click', function () {
+    var noUN      = $.trim($('#nomorUN').val());
+    var nama      = $.trim($('#namaSiswa').val());
+    var kelamin   = $('input[name="jenisKelamin"]:checked').val();
+    var pilihan1  = $.trim($('#tujuan1').val());
+    var pilihan2  = $.trim($('#tujuan2').val());
+    var bi        = $('#nilaiIndonesia').val();
+    var mtk       = $('#nilaiMatematika').val();
+    var sains     = $('#nilaiIPA').val();
+
+    if (!noUN || !nama || !pilihan1 || !pilihan2 || !bi || !mtk || !sains) {
+      tampilkanNotif('<strong>Perhatian!</strong> Semua field yang wajib harus diisi.', 'warning');
+      return;
+    }
+
+    if (!kelamin) {
+      tampilkanNotif('<strong>Perhatian!</strong> Jenis kelamin harus dipilih.', 'warning');
+      return;
+    }
+
+    var daftarNilai = [
+      { id: '#nilaiIndonesia', nama: 'Bahasa Indonesia' },
+      { id: '#nilaiMatematika', nama: 'Matematika' },
+      { id: '#nilaiIPA', nama: 'IPA' }
+    ];
+
+    var nilaiValid = true;
+    $.each(daftarNilai, function (i, item) {
+      var angka = parseFloat($(item.id).val());
+      if (angka < 0 || angka > 100) {
+        tampilkanNotif('<strong>Nilai ' + item.nama + '</strong> harus berada di antara 0 hingga 100.', 'danger');
+        nilaiValid = false;
+        return false;
+      }
+    });
+
+    if (!nilaiValid) return;
+
+    kalkulasiNilai();
+
+    var total1 = $('#totalAkhir1').text();
+
+    if (confirm('Data sudah lengkap.\nTotal nilai pilihan 1: ' + total1 + '\n\nYakin ingin menyimpan?')) {
+      tampilkanNotif(
+        '✔ Pendaftaran atas nama <strong>' + nama + '</strong> berhasil disimpan!',
+        'success'
+      );
+    }
+  });
+  
+  $('#btnReset').on('click', function () {
+    if (!confirm('Apakah Anda yakin ingin mereset semua isian?')) return;
+
+    var daftarInput = [
+      '#nomorUN', '#namaSiswa', '#tmptLahir', '#tglLahir',
+      '#namaWali', '#alamatLengkap', '#kotaAsal', '#noHP',
+      '#sekolahAsal', '#tujuan1', '#tujuan2',
+      '#nilaiIndonesia', '#nilaiMatematika', '#nilaiIPA', '#nilaiBonus'
+    ];
+
+    $.each(daftarInput, function (i, sel) {
+      $(sel).val('');
+    });
+
+    $('input[name="jenisKelamin"]').prop('checked', false);
+    $('#pilihAgama').val('');
+    $('#npl1, #npl2').val('0');
+    $('#totalNUSM').val('0');
+    $('#totalAkhir1, #totalAkhir2').text('0');
+    $('#notifArea').html('');
+
+    tampilkanNotif('Form berhasil direset.', 'info');
+  });
+
+});
+
+</script>
+
+</body>
+</html>
